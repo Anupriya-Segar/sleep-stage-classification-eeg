@@ -72,6 +72,4 @@ Python · MNE · NumPy · Pandas · SciPy · Scikit-learn · TensorFlow/Keras ·
 
 ---
 
-**📄 Project Presentation:** [View the presentation](Sleep_Stage_Classification_EEG_final.pptx)
-
 **📂 Dataset:** [Sleep-EDF Expanded – PhysioNet](https://physionet.org/content/sleep-edfx/1.0.0/)
